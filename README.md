@@ -17,6 +17,6 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
 
 ## Projects
   1. [Raspberry Pi Configuration](projects/raspberry_pi_configuration.md)
-  2. [SSH Key Authentication and Hardening](projects/ssh_key_authentication_and_hardening.md)
+  2. [SSH Key Authentication and Hardening](projects/pi_ssh_key_authentication_and_hardening.md)
   3. [Lenovo ThinkPad Linux Deployment](projects/thinkpad_linux_deployment.md)
   
