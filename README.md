@@ -10,12 +10,13 @@ This repository is to build a portfolio of hands-on IT projects documenting my e
   - CompTIA Sec+
 
 ## Equipment
-- [Desktop](Equipment/Desktop.md)
-- [HP Laptop](Equipment/HP%20Laptop.md)
-- [Raspberry Pi](Equipment/Raspberry%20Pi.md)
-- [Lenovo ThinkPad](Equipment/Lenovo%20ThinkPad.md)
+- [Desktop](equipment/desktop.md)
+- [HP Laptop](equipment/hp_laptop.md)
+- [Raspberry Pi](equipment/raspberry_pi.md)
+- [Lenovo ThinkPad](equipment/lenovo_thinkpad.md)
 
 ## Projects
-  1. [Raspberry Pi Configuration](Projects/Raspberry%20Pi%20Configuration.md)
-  2. [SSH Key Authentication and Hardening](Projects/SSH%20Key%20Authentication%20and%20Hardening.md)
+  1. [Raspberry Pi Configuration](projects/raspberry_pi_configuration.md)
+  2. [SSH Key Authentication and Hardening](projects/ssh_key_authentication_and_hardening.md)
+  3. [Lenovo ThinkPad Linux Deployment](projects/thinkpad_linux_deployment.md)
   
