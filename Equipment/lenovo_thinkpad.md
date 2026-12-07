@@ -41,10 +41,6 @@
 - SGX disabled or unsupported by BIOS.
 - Potential Bluetooth initialization issue.
 
-## Associated Projects
-
-- [ThinkPad Linux Deployment](../projects/thinkpad_linux_deployment.md)
-
 ## Status
 
 Operational
