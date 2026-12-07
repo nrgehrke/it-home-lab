@@ -5,42 +5,42 @@
 | Component | Specification |
 |---|---|
 | Manufacturer | Lenovo |
-| Product Line | ThinkPad |
+| Model | ThinkPad |
 | Processor | Intel Celeron 3865U @ 1.80 GHz |
-| CPU Cores | 2 |
+| CPU | Dual-core Intel Celeron |
 | Architecture | x86-64 |
-| Memory | 4 GB RAM |
+| RAM | 4 GB |
 | Storage | 256 GB SanDisk SSD |
-| Virtualization Support | Intel VT-x |
-| Network Connectivity | Wi-Fi / Ethernet |
+| Network | Wi-Fi / Ethernet |
 
-## Software Configuration
+## Operating System
 
-| Component | Configuration |
+| Component | Specification |
 |---|---|
-| Operating System | Debian 13 (Trixie) |
-| Desktop Environment | XFCE |
-| Package Manager | APT |
-| Network Manager | NetworkManager |
-| IP Assignment | DHCP Reservation |
-| Remote Access | OpenSSH |
-| Authentication | ED25519 Public Key |
-| Time Synchronization | systemd-timesyncd |
+| Operating System | Debian |
+| Distribution | Debian 13 (Trixie) |
+| Architecture | 64-bit |
+| Interface | XFCE Desktop / Command Line |
 
-## Purpose
+## Home Lab Role
 
-- Linux system administration
-- Networking and cybersecurity projects
-- Remote system management
-- Automation and scripting
-- Software and service testing
+Dedicated Linux workstation utilized for experimentation with networking, system administration, cybersecurity, automation, and software testing.
+
+## Current Configuration
+
+- XFCE desktop environment
+- Wireless network connectivity
+- DHCP reservation
+- SSH remote administration
+- ED25519 public key authentication
+- Password-based SSH authentication disabled
+- Keyboard-interactive SSH authentication disabled
+- Direct remote root login disabled
+- Automatic time synchronization
+- Updated operating system
 
 ## Known Issues
 
-- Nonfunctional H key on the integrated keyboard.
-- SGX disabled or unsupported by BIOS.
-- Potential Bluetooth initialization issue.
-
-## Status
-
-Operational
+- Nonfunctional H key on integrated keyboard
+- SGX disabled or unsupported by BIOS
+- Potential Bluetooth initialization issue
