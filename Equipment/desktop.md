@@ -32,8 +32,3 @@ Primary workstation for remote administration, virtualization, software developm
 - OpenSSH client
 - ED25519 SSH key pair
 - Passphrase-protected private key
-
-## Associated Projects
-
-1. [Raspberry Pi Configuration](../Projects/Raspberry%20Pi%20Configuration.md)
-2. [SSH Key Authentication and Hardening](../Projects/SSH%20Key%20Authentication%20and%20Hardening.md)
