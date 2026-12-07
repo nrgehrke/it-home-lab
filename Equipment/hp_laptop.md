@@ -24,6 +24,3 @@ Secondary workstation for Windows administration, endpoint management, networkin
 
 - Pending home lab configuration
 
-## Associated Projects
-
-- Pending
